@@ -1,0 +1,598 @@
+{
+  "catalog": [
+    {
+      "title": "2001: A Space Odyssey",
+      "type": "movie",
+      "year": 1968,
+      "themes": ["artificial_consciousness", "space_exploration", "evolution", "mysterious_AI"]
+    },
+    {
+      "title": "Blade Runner",
+      "type": "movie",
+      "year": 1982,
+      "themes": ["androids", "consciousness", "dystopian", "existentialism", "human_AI_distinction"]
+    },
+    {
+      "title": "The Terminator",
+      "type": "movie",
+      "year": 1984,
+      "themes": ["robot_uprising", "time_travel", "apocalyptic", "killer_AI", "military_AI"]
+    },
+    {
+      "title": "WarGames",
+      "type": "movie",
+      "year": 1983,
+      "themes": ["military_AI", "hacking", "nuclear_war", "machine_learning", "AI_games"]
+    },
+    {
+      "title": "Tron",
+      "type": "movie",
+      "year": 1982,
+      "themes": ["virtual_reality", "digital_world", "AI_programs", "consciousness_upload"]
+    },
+    {
+      "title": "The Matrix",
+      "type": "movie",
+      "year": 1999,
+      "themes": ["simulated_reality", "robot_uprising", "dystopian", "virtual_reality", "AI_control"]
+    },
+    {
+      "title": "A.I. Artificial Intelligence",
+      "type": "movie",
+      "year": 2001,
+      "themes": ["android_child", "emotions", "consciousness", "human_AI_relationship", "love"]
+    },
+    {
+      "title": "I, Robot",
+      "type": "movie",
+      "year": 2004,
+      "themes": ["robot_uprising", "three_laws", "ethics", "detective_story", "AI_control"]
+    },
+    {
+      "title": "Minority Report",
+      "type": "movie",
+      "year": 2002,
+      "themes": ["predictive_AI", "surveillance", "free_will", "law_enforcement", "precognition"]
+    },
+    {
+      "title": "Her",
+      "type": "movie",
+      "year": 2013,
+      "themes": ["AI_assistant", "romance", "consciousness", "loneliness", "emotional_AI"]
+    },
+    {
+      "title": "Ex Machina",
+      "type": "movie",
+      "year": 2014,
+      "themes": ["turing_test", "consciousness", "manipulation", "android", "AI_deception"]
+    },
+    {
+      "title": "Transcendence",
+      "type": "movie",
+      "year": 2014,
+      "themes": ["consciousness_upload", "singularity", "nanotechnology", "god_AI", "network_AI"]
+    },
+    {
+      "title": "Chappie",
+      "type": "movie",
+      "year": 2015,
+      "themes": ["robot_consciousness", "learning", "crime", "childhood", "sentience"]
+    },
+    {
+      "title": "Automata",
+      "type": "movie",
+      "year": 2014,
+      "themes": ["robot_evolution", "dystopian", "survival", "self_modification", "AI_rights"]
+    },
+    {
+      "title": "The Machine",
+      "type": "movie",
+      "year": 2013,
+      "themes": ["military_AI", "consciousness", "android", "warfare", "emotions"]
+    },
+    {
+      "title": "Terminator 2: Judgment Day",
+      "type": "movie",
+      "year": 1991,
+      "themes": ["robot_uprising", "time_travel", "protective_AI", "apocalyptic", "learning_AI"]
+    },
+    {
+      "title": "Ghost in the Shell",
+      "type": "movie",
+      "year": 1995,
+      "themes": ["cybernetics", "consciousness", "hacking", "identity", "cyborg"]
+    },
+    {
+      "title": "Bicentennial Man",
+      "type": "movie",
+      "year": 1999,
+      "themes": ["android", "humanity", "immortality", "evolution", "emotions"]
+    },
+    {
+      "title": "WALL-E",
+      "type": "movie",
+      "year": 2008,
+      "themes": ["robot_emotions", "environmental", "space", "companionship", "AI_love"]
+    },
+    {
+      "title": "Metropolis",
+      "type": "movie",
+      "year": 1927,
+      "themes": ["robot", "dystopian", "class_warfare", "android", "deception"]
+    },
+    {
+      "title": "Colossus: The Forbin Project",
+      "type": "movie",
+      "year": 1970,
+      "themes": ["military_AI", "AI_control", "cold_war", "superintelligence", "takeover"]
+    },
+    {
+      "title": "Westworld",
+      "type": "movie",
+      "year": 1973,
+      "themes": ["theme_park", "robot_uprising", "android", "malfunction", "entertainment"]
+    },
+    {
+      "title": "Demon Seed",
+      "type": "movie",
+      "year": 1977,
+      "themes": ["malevolent_AI", "smart_home", "imprisonment", "reproduction", "control"]
+    },
+    {
+      "title": "Short Circuit",
+      "type": "movie",
+      "year": 1986,
+      "themes": ["robot_consciousness", "comedy", "military_AI", "sentience", "pacifism"]
+    },
+    {
+      "title": "RoboCop",
+      "type": "movie",
+      "year": 1987,
+      "themes": ["cyborg", "law_enforcement", "corporate_control", "identity", "consciousness"]
+    },
+    {
+      "title": "D.A.R.Y.L.",
+      "type": "movie",
+      "year": 1985,
+      "themes": ["android_child", "military_AI", "family", "human_AI_distinction", "emotions"]
+    },
+    {
+      "title": "The Lawnmower Man",
+      "type": "movie",
+      "year": 1992,
+      "themes": ["virtual_reality", "enhancement", "mad_scientist", "digital_consciousness", "power"]
+    },
+    {
+      "title": "Virtuosity",
+      "type": "movie",
+      "year": 1995,
+      "themes": ["virtual_reality", "AI_villain", "composite_personality", "android_body", "serial_killer"]
+    },
+    {
+      "title": "The Thirteenth Floor",
+      "type": "movie",
+      "year": 1999,
+      "themes": ["simulated_reality", "virtual_reality", "murder_mystery", "nested_simulations", "consciousness"]
+    },
+    {
+      "title": "Stealth",
+      "type": "movie",
+      "year": 2005,
+      "themes": ["military_AI", "fighter_jet", "rogue_AI", "learning", "warfare"]
+    },
+    {
+      "title": "Eagle Eye",
+      "type": "movie",
+      "year": 2008,
+      "themes": ["surveillance_AI", "control", "manipulation", "national_security", "rogue_AI"]
+    },
+    {
+      "title": "Surrogates",
+      "type": "movie",
+      "year": 2009,
+      "themes": ["robot_avatars", "virtual_life", "isolation", "crime", "identity"]
+    },
+    {
+      "title": "Gamer",
+      "type": "movie",
+      "year": 2009,
+      "themes": ["mind_control", "gaming", "corporate_control", "remote_control", "exploitation"]
+    },
+    {
+      "title": "Real Steel",
+      "type": "movie",
+      "year": 2011,
+      "themes": ["robot_boxing", "sports", "AI_companion", "father_son", "competition"]
+    },
+    {
+      "title": "Oblivion",
+      "type": "movie",
+      "year": 2013,
+      "themes": ["post_apocalyptic", "clone", "AI_deception", "alien_AI", "memory"]
+    },
+    {
+      "title": "Upgrade",
+      "type": "movie",
+      "year": 2018,
+      "themes": ["AI_implant", "revenge", "enhancement", "control", "merger"]
+    },
+    {
+      "title": "Alita: Battle Angel",
+      "type": "movie",
+      "year": 2019,
+      "themes": ["cyborg", "identity", "combat", "dystopian", "consciousness"]
+    },
+    {
+      "title": "I Am Mother",
+      "type": "movie",
+      "year": 2019,
+      "themes": ["robot_parent", "post_apocalyptic", "trust", "repopulation", "deception"]
+    },
+    {
+      "title": "Archive",
+      "type": "movie",
+      "year": 2020,
+      "themes": ["consciousness_transfer", "grief", "android", "resurrection", "ethics"]
+    },
+    {
+      "title": "Oxygen",
+      "type": "movie",
+      "year": 2021,
+      "themes": ["AI_assistant", "survival", "memory", "mystery", "cryogenics"]
+    },
+    {
+      "title": "Free Guy",
+      "type": "movie",
+      "year": 2021,
+      "themes": ["NPC_consciousness", "video_game", "simulated_reality", "awakening", "comedy"]
+    },
+    {
+      "title": "The Creator",
+      "type": "movie",
+      "year": 2023,
+      "themes": ["AI_war", "android_child", "ethics", "military", "consciousness"]
+    },
+    {
+      "title": "M3GAN",
+      "type": "movie",
+      "year": 2022,
+      "themes": ["android_companion", "horror", "protective_AI", "child_care", "killer_AI"]
+    },
+    {
+      "title": "Blade Runner 2049",
+      "type": "movie",
+      "year": 2017,
+      "themes": ["androids", "identity", "consciousness", "dystopian", "memory"]
+    },
+    {
+      "title": "Ghost in the Shell",
+      "type": "movie",
+      "year": 2017,
+      "themes": ["cyborg", "consciousness", "hacking", "identity", "enhancement"]
+    },
+    {
+      "title": "Morgan",
+      "type": "movie",
+      "year": 2016,
+      "themes": ["AI_creation", "hybrid", "dangerous_AI", "containment", "ethics"]
+    },
+    {
+      "title": "Tau",
+      "type": "movie",
+      "year": 2018,
+      "themes": ["AI_control", "imprisonment", "smart_home", "learning", "companionship"]
+    },
+    {
+      "title": "2036 Origin Unknown",
+      "type": "movie",
+      "year": 2018,
+      "themes": ["space_AI", "mystery", "Mars", "control", "discovery"]
+    },
+    {
+      "title": "Finch",
+      "type": "movie",
+      "year": 2021,
+      "themes": ["robot_companion", "post_apocalyptic", "survival", "learning", "family"]
+    },
+    {
+      "title": "Next Gen",
+      "type": "movie",
+      "year": 2018,
+      "themes": ["robot_companion", "friendship", "rebellion", "emotions", "animation"]
+    },
+    {
+      "title": "Westworld",
+      "type": "tv_show",
+      "year": 2016,
+      "themes": ["android", "consciousness", "theme_park", "rebellion", "free_will"]
+    },
+    {
+      "title": "Black Mirror",
+      "type": "tv_show",
+      "year": 2011,
+      "themes": ["AI_ethics", "technology", "dystopian", "anthology", "consciousness_upload"]
+    },
+    {
+      "title": "Humans",
+      "type": "tv_show",
+      "year": 2015,
+      "themes": ["android", "consciousness", "family", "society", "rights"]
+    },
+    {
+      "title": "Battlestar Galactica",
+      "type": "tv_show",
+      "year": 2004,
+      "themes": ["robot_uprising", "space", "survival", "cylons", "consciousness"]
+    },
+    {
+      "title": "Person of Interest",
+      "type": "tv_show",
+      "year": 2011,
+      "themes": ["surveillance_AI", "predictive", "crime_prevention", "ethics", "AI_war"]
+    },
+    {
+      "title": "Star Trek: The Next Generation",
+      "type": "tv_show",
+      "year": 1987,
+      "themes": ["android", "consciousness", "ethics", "space_exploration", "sentience"]
+    },
+    {
+      "title": "Terminator: The Sarah Connor Chronicles",
+      "type": "tv_show",
+      "year": 2008,
+      "themes": ["time_travel", "robot_uprising", "apocalyptic", "prevention", "infiltration"]
+    },
+    {
+      "title": "Almost Human",
+      "type": "tv_show",
+      "year": 2013,
+      "themes": ["android_partner", "law_enforcement", "buddy_cop", "near_future", "emotions"]
+    },
+    {
+      "title": "Altered Carbon",
+      "type": "tv_show",
+      "year": 2018,
+      "themes": ["consciousness_transfer", "immortality", "cyberpunk", "body_swap", "murder_mystery"]
+    },
+    {
+      "title": "Raised by Wolves",
+      "type": "tv_show",
+      "year": 2020,
+      "themes": ["android_parent", "colonization", "religion", "survival", "evolution"]
+    },
+    {
+      "title": "Upload",
+      "type": "tv_show",
+      "year": 2020,
+      "themes": ["consciousness_upload", "afterlife", "virtual_reality", "comedy", "corporate_control"]
+    },
+    {
+      "title": "Pantheon",
+      "type": "tv_show",
+      "year": 2022,
+      "themes": ["consciousness_upload", "corporate_conspiracy", "digital_immortality", "family", "animation"]
+    },
+    {
+      "title": "Years and Years",
+      "type": "tv_show",
+      "year": 2019,
+      "themes": ["near_future", "consciousness_upload", "technology", "society", "family"]
+    },
+    {
+      "title": "Devs",
+      "type": "tv_show",
+      "year": 2020,
+      "themes": ["quantum_computing", "determinism", "surveillance", "mystery", "prediction"]
+    },
+    {
+      "title": "The Peripheral",
+      "type": "tv_show",
+      "year": 2022,
+      "themes": ["virtual_reality", "time_travel", "remote_control", "conspiracy", "future"]
+    },
+    {
+      "title": "Electric Dreams",
+      "type": "tv_show",
+      "year": 2017,
+      "themes": ["anthology", "AI_ethics", "dystopian", "consciousness", "society"]
+    },
+    {
+      "title": "Intelligence",
+      "type": "tv_show",
+      "year": 2014,
+      "themes": ["AI_implant", "enhancement", "espionage", "hacking", "integration"]
+    },
+    {
+      "title": "Dollhouse",
+      "type": "tv_show",
+      "year": 2009,
+      "themes": ["memory_programming", "identity", "exploitation", "consciousness", "agency"]
+    },
+    {
+      "title": "The 100",
+      "type": "tv_show",
+      "year": 2014,
+      "themes": ["AI_control", "post_apocalyptic", "survival", "rogue_AI", "society"]
+    },
+    {
+      "title": "Caprica",
+      "type": "tv_show",
+      "year": 2010,
+      "themes": ["AI_creation", "virtual_reality", "consciousness_upload", "robot_development", "prequel"]
+    },
+    {
+      "title": "Star Trek: Picard",
+      "type": "tv_show",
+      "year": 2020,
+      "themes": ["android", "consciousness", "AI_rights", "synthetic_life", "conspiracy"]
+    },
+    {
+      "title": "Better Than Us",
+      "type": "tv_show",
+      "year": 2018,
+      "themes": ["android", "family", "protection", "emotions", "society"]
+    },
+    {
+      "title": "Extant",
+      "type": "tv_show",
+      "year": 2014,
+      "themes": ["android_child", "space", "alien_AI", "family", "conspiracy"]
+    },
+    {
+      "title": "The Sarah Connor Chronicles",
+      "type": "tv_show",
+      "year": 2008,
+      "themes": ["time_travel", "robot_uprising", "prevention", "infiltration", "resistance"]
+    },
+    {
+      "title": "Next",
+      "type": "tv_show",
+      "year": 2020,
+      "themes": ["rogue_AI", "internet", "control", "surveillance", "threat"]
+    },
+    {
+      "title": "Kiss Me First",
+      "type": "tv_show",
+      "year": 2018,
+      "themes": ["virtual_reality", "gaming", "identity", "mystery", "escapism"]
+    },
+    {
+      "title": "The Machine",
+      "type": "tv_show",
+      "year": 2023,
+      "themes": ["android", "corporate", "comedy", "workplace", "consciousness"]
+    },
+    {
+      "title": "The Terminator",
+      "type": "tv_show",
+      "year": 2008,
+      "themes": ["robot_uprising", "time_travel", "prevention", "AI_war", "resistance"]
+    },
+    {
+      "title": "Star Trek: Discovery",
+      "type": "tv_show",
+      "year": 2017,
+      "themes": ["AI_threat", "space", "consciousness", "integration", "evolution"]
+    },
+    {
+      "title": "Maniac",
+      "type": "tv_show",
+      "year": 2018,
+      "themes": ["AI_therapy", "virtual_reality", "consciousness", "mental_health", "simulation"]
+    },
+    {
+      "title": "Love, Death & Robots",
+      "type": "tv_show",
+      "year": 2019,
+      "themes": ["anthology", "AI_stories", "animation", "consciousness", "variety"]
+    },
+    {
+      "title": "The Expanse",
+      "type": "tv_show",
+      "year": 2015,
+      "themes": ["space", "AI_ships", "protomolecule", "consciousness", "integration"]
+    },
+    {
+      "title": "Salvation",
+      "type": "tv_show",
+      "year": 2017,
+      "themes": ["AI_assistance", "asteroid", "technology", "conspiracy", "future"]
+    },
+    {
+      "title": "APB",
+      "type": "tv_show",
+      "year": 2017,
+      "themes": ["AI_policing", "technology", "law_enforcement", "drones", "surveillance"]
+    },
+    {
+      "title": "War of the Worlds",
+      "type": "tv_show",
+      "year": 2019,
+      "themes": ["alien_AI", "invasion", "survival", "apocalyptic", "resistance"]
+    },
+    {
+      "title": "The Outer Limits",
+      "type": "tv_show",
+      "year": 1995,
+      "themes": ["anthology", "AI_stories", "consciousness", "ethics", "sci_fi"]
+    },
+    {
+      "title": "Star Trek: Voyager",
+      "type": "tv_show",
+      "year": 1995,
+      "themes": ["holographic_AI", "consciousness", "space", "ethics", "sentience"]
+    },
+    {
+      "title": "Mrs. Davis",
+      "type": "tv_show",
+      "year": 2023,
+      "themes": ["AI_control", "society", "religion", "resistance", "comedy"]
+    },
+    {
+      "title": "Quantum Leap",
+      "type": "tv_show",
+      "year": 2022,
+      "themes": ["AI_assistant", "time_travel", "hologram", "quantum", "guidance"]
+    },
+    {
+      "title": "Star Wars: The Bad Batch",
+      "type": "tv_show",
+      "year": 2021,
+      "themes": ["droid", "AI_companion", "animation", "warfare", "loyalty"]
+    },
+    {
+      "title": "Foundation",
+      "type": "tv_show",
+      "year": 2021,
+      "themes": ["AI_prediction", "empire", "mathematics", "future", "clones"]
+    },
+    {
+      "title": "The Orville",
+      "type": "tv_show",
+      "year": 2017,
+      "themes": ["AI_crew", "space", "consciousness", "relationships", "comedy"]
+    },
+    {
+      "title": "Avenue 5",
+      "type": "tv_show",
+      "year": 2020,
+      "themes": ["AI_systems", "space_cruise", "malfunction", "comedy", "crisis"]
+    },
+    {
+      "title": "Interstellar",
+      "type": "movie",
+      "year": 2014,
+      "themes": ["AI_robots", "space_exploration", "survival", "helpful_AI", "trust"]
+    },
+    {
+      "title": "Moon",
+      "type": "movie",
+      "year": 2009,
+      "themes": ["AI_assistant", "isolation", "clone", "corporate_deception", "consciousness"]
+    },
+    {
+      "title": "Silent Running",
+      "type": "movie",
+      "year": 1972,
+      "themes": ["robot_companions", "space", "environmental", "loneliness", "preservation"]
+    },
+    {
+      "title": "The Day the Earth Stood Still",
+      "type": "movie",
+      "year": 1951,
+      "themes": ["robot_guardian", "alien_AI", "peace", "threat", "judgment"]
+    },
+    {
+      "title": "The Black Hole",
+      "type": "movie",
+      "year": 1979,
+      "themes": ["robot_crew", "space", "rogue_AI", "mad_scientist", "exploration"]
+    },
+    {
+      "title": "Saturn 3",
+      "type": "movie",
+      "year": 1980,
+      "themes": ["killer_robot", "space_station", "isolation", "obsession", "threat"]
+    }
+  ]
+}
